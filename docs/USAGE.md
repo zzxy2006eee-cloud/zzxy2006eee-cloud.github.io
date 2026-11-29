@@ -27,7 +27,7 @@
   "title": { "zh": "你的姓名 · 个人学术主页", "en": "Your Name · Academic Homepage" },
   // 网页描述 / 搜索摘要。右侧可见的“关于我”正文请修改 about
   "description": { "zh": "我的研究与项目主页", "en": "My research and projects" },
-  "repository": "your-username/academichomepage.github.io",
+  "repository": "your-username/your-username.github.io",
   "githubUsername": "your-username",
   "defaultLanguage": "zh",
   "favicon": "assets/favicon.svg"
@@ -495,7 +495,7 @@ git push origin main
 3. 工作流 `.github/workflows/pages.yml` 自动完成同步、校验、构建和发布。
 4. 新增内容后提交并推送即可更新网站，不需要提交 `dist/`。
 
-仓库名 `academichomepage.github.io` 是项目仓库，因此地址是 `https://用户名.github.io/academichomepage.github.io/`。如果希望地址为 `https://用户名.github.io/`，仓库必须命名为 `用户名.github.io`。本项目使用相对资源路径，支持两种部署形式。
+个人主页仓库命名为 `用户名.github.io` 时，网站地址为 `https://用户名.github.io/`；普通项目仓库则发布到 `https://用户名.github.io/仓库名/`。本项目使用相对资源路径，支持两种部署形式。
 
 ### 贡献数据
 

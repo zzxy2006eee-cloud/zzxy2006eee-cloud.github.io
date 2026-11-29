@@ -33,7 +33,7 @@
 ## 项目目录
 
 ```text
-academichomepage.github.io/
+zzxy2006eee-cloud.github.io/
 ├─ config.jsonc                 # 个人资料、双语内容、项目与媒体路径
 ├─ index.html                   # 主页入口
 ├─ src/

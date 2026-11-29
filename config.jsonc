@@ -14,7 +14,7 @@
   },
   // 本主页源码仓库：填写 用户名/仓库名，或完整 https://github.com/用户名/仓库名。
   // 只控制页脚源码链接，不会移动仓库或改变 GitHub Pages 域名。
-  "repository": "zzxy2006eee-cloud/academichomepage.github.io",
+  "repository": "zzxy2006eee-cloud/zzxy2006eee-cloud.github.io",
   // 贡献热力图、上游 PR 和侧栏链接使用的 GitHub 用户名。
   "githubUsername": "zzxy2006eee-cloud",
   // 首次访问语言：zh / en；老访客会保留自己的语言选择。
