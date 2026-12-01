@@ -111,7 +111,6 @@
     const contacts = [
       [w("所在地", "Location"), l(p.location) && esc(l(p.location))],
       [w("邮箱", "Email"), p.email && link(`mailto:${p.email}`, esc(p.email))],
-      ["GitHub", link(`https://github.com/${data.githubUsername}`, esc(data.githubUsername))],
     ].filter(([, value]) => value);
     // Example publications must never become claims in an exported resume.
     const includePapers = data.resume?.includePublications ?? !data.demo;

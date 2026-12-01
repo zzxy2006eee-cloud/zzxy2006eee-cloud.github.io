@@ -9,8 +9,8 @@
   },
   // 网页描述 / 搜索摘要，不会替换右侧“关于我”；关于我在 about 中编辑。
   "description": {
-    "zh": "周轩羽，电子科技大学2024级本科生。研究兴趣：视觉感知、导航与SLAM、4D世界模型。展示无人机导航与视觉、机场清扫机器人项目及GitHub贡献。",
-    "en": "Xuanyu Zhou, a UESTC undergraduate who entered in 2024. Research interests: visual perception, navigation and SLAM, and 4D world models. Explore robotics projects and GitHub contributions.",
+    "zh": "周轩羽，电子科技大学2024级本科生。研究兴趣：Vision、Navigation、SLAM、LLM、ROS、PX4、Fast-LIO、EGO-Planner。展示无人机导航与视觉、机场清扫机器人项目及GitHub贡献。",
+    "en": "Xuanyu Zhou, a UESTC undergraduate who entered in 2024. Research interests: Vision, Navigation, SLAM, LLM, ROS, PX4, Fast-LIO and EGO-Planner. Explore robotics projects and GitHub contributions.",
   },
   // 本主页源码仓库：填写 用户名/仓库名，或完整 https://github.com/用户名/仓库名。
   // 只控制页脚源码链接，不会移动仓库或改变 GitHub Pages 域名。
@@ -47,8 +47,8 @@
     },
     "lab": "",
     "location": {
-      "zh": "中国",
-      "en": "China",
+      "zh": "四川成都",
+      "en": "Chengdu, Sichuan",
     },
     "email": "1285027656@qq.com",
     "cvUrl": "",
@@ -62,18 +62,14 @@
   },
   // 研究方向，按下面顺序显示。
   "interests": [
-    {
-      "zh": "视觉感知",
-      "en": "Visual perception",
-    },
-    {
-      "zh": "导航与 SLAM",
-      "en": "Navigation & SLAM",
-    },
-    {
-      "zh": "4D 世界模型",
-      "en": "4D world models",
-    },
+    "Vision",
+    "Navigation",
+    "SLAM",
+    "LLM",
+    "ROS",
+    "PX4",
+    "Fast-LIO",
+    "EGO-Planner",
   ],
   // 专业技能。title 为空时不显示分组标题；items 中可以添加文字或双语对象。
   "skills": [
@@ -97,8 +93,8 @@
       "en": "Hello, I am Xuanyu Zhou, an undergraduate at the University of Electronic Science and Technology of China (UESTC). I entered in 2024 and am from China.",
     },
     {
-      "zh": "我的研究兴趣包括视觉感知、导航与 SLAM，以及 4D 世界模型。",
-      "en": "My research interests include visual perception, navigation and SLAM, and 4D world models.",
+      "zh": "我的研究兴趣包括Vision、Navigation、SLAM、LLM、ROS、PX4、Fast-LIO、EGO-Planner。",
+      "en": "My research interests include Vision, Navigation, SLAM, LLM, ROS, PX4, Fast-LIO and EGO-Planner.",
     },
     {
       "zh": "这里记录我的无人机导航与视觉、机器人感知与导航项目。欢迎通过 GitHub 或邮件交流。",
