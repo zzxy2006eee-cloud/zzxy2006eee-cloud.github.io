@@ -239,8 +239,8 @@
       },
       "cover": "assets/images/drone-navigation.png",
       "description": {
-        "zh": "基于 ROS、PX4 与 Gazebo 的四旋翼巡检、建图定位和导航仿真。",
-        "en": "A ROS, PX4, and Gazebo simulation workspace for quadrotor inspection, mapping, localization, and navigation.",
+        "zh": "面向居民楼道消防通道的四旋翼巡检系统，支持三维建图、定位导航、自主避障与杂物识别。",
+        "en": "A quadrotor inspection system for residential fire-access corridors, supporting 3D mapping, localization, autonomous navigation, obstacle avoidance and clutter detection.",
       },
       "research": {
         "zh": "Faster-LIO 定位、A* 全局路线与 EGO 局部规划",
@@ -248,8 +248,8 @@
       },
       "role": "",
       "outcome": {
-        "zh": "Qt/RViz 操作台与区域巡检流程；处于仿真验证阶段",
-        "en": "Qt/RViz console and area-inspection workflow; simulation validation in progress",
+        "zh": "通过 Qt/RViz 操作台完成区域覆盖与跨楼层巡检，记录巡检路线、相机关键帧与杂物识别结果。",
+        "en": "A Qt/RViz console coordinates area coverage and cross-floor inspection, recording inspection routes, camera keyframes and clutter-detection results.",
       },
       "tags": ["ROS", "PX4", "SLAM", "EGO"],
       "repository": "https://github.com/zzxy2006eee-cloud/drone-nav-and-vision",
@@ -538,8 +538,8 @@
         "achievements": [],
       },
       "details": {
-        "zh": "项目基于 ROS Noetic，集成 PX4 SITL、Gazebo Classic、MID360 仿真、Faster-LIO 定位以及 Qt/RViz 操作台，衔接全局 A* 路线与 EGO 局部规划。支持在线建图、加载地图、区域选择、巡检路线与相机关键帧记录。根据仓库说明，项目仍处于仿真验证阶段，新增巡检功能尚未完成飞行验收，实机验收也尚未完成。",
-        "en": "This ROS Noetic workspace integrates PX4 SITL, Gazebo Classic, simulated MID360 sensing, Faster-LIO localization, and a Qt/RViz console. It connects global A* routes with EGO local planning and includes online mapping, map loading, area selection, inspection routes, and camera keyframe recording. The repository describes ongoing simulation validation; flight acceptance for the new inspection functionality and real-hardware acceptance are still pending.",
+        "zh": "项目基于 ROS Noetic 与 PX4，融合 MID360 激光惯性观测和 Faster-LIO 定位，通过全局 A* 路线与 EGO 局部规划完成自主导航与避障。支持在线三维建图、加载地图、区域覆盖与跨楼层巡检，使用 YOLOv8n 识别楼道堆砌杂物，并记录巡检轨迹、相机关键帧与隐患图像。Qt/RViz 操作台提供区域选择、路线预览、任务授权和飞行状态可视化。",
+        "en": "Built on ROS Noetic and PX4, the system combines MID360 LiDAR-inertial sensing and Faster-LIO localization with global A* routes and EGO local planning for autonomous navigation and obstacle avoidance. It supports online 3D mapping, map loading, area coverage and cross-floor inspection. YOLOv8n detects corridor clutter, while inspection trajectories, camera keyframes and hazard images are recorded. The Qt/RViz console provides area selection, route preview, task authorization and flight-status visualization.",
       },
     },
     {
