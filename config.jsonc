@@ -134,17 +134,7 @@
       "certificate": "assets/images/awards/scholarship-2024-2025.jpg",
       "certificateCropLeft": 1.1,
       "organization": "",
-      "year": "2024–2025",
-    },
-    {
-      "title": {
-        "zh": "优秀学生一等奖学金",
-        "en": "First-Class Outstanding Student Scholarship",
-      },
-      "level": { "zh": "校级", "en": "University" },
-      "certificate": "assets/images/awards/pending.svg",
-      "organization": "",
-      "year": "2025–2026",
+      "year": "2024-2025 2025-2026",
     },
     {
       "title": {
