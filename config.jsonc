@@ -176,6 +176,16 @@
       "organization": "",
       "year": "2026",
     },
+    {
+      "title": {
+        "zh": "2026年度中国青年科技创新“揭榜挂帅”擂台赛全国一等奖",
+        "en": "2026 China Youth Science and Technology Innovation Challenge — National First Prize",
+      },
+      "level": { "zh": "国家级", "en": "National" },
+      "certificate": "assets/images/awards/youth-innovation-national-first-prize-2026.png",
+      "organization": "",
+      "year": "2026",
+    },
   ],
   // 实习经历：company 公司/机构、position 岗位、period 时间、description 工作内容与成果。
   // 支持 { "zh": "中文", "en": "English" }；按列表顺序展示。未填写时不进入 PDF 简历。
