@@ -800,13 +800,13 @@
           },
           {
             "title": {
-              "zh": "获奖名次",
-              "en": "Competition Results",
+              "zh": "全国一等奖 · 国家级",
+              "en": "National First Prize",
             },
-            "image": "",
+            "image": "assets/images/awards/youth-innovation-national-first-prize-2026.png",
             "description": {
-              "zh": "",
-              "en": "",
+              "zh": "2026年度中国青年科技创新“揭榜挂帅”擂台赛全国一等奖。获奖项目：净途智行——面向智慧环卫的国产无人清扫车系统。",
+              "en": "National First Prize in the 2026 China Youth Science and Technology Innovation Challenge. Awarded project: Jingtu Zhixing — a domestically developed autonomous sweeping vehicle system for smart sanitation.",
             },
             "url": "",
           },
